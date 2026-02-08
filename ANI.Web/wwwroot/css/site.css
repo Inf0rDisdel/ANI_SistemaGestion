@@ -1,0 +1,24 @@
+/* Gradiente principal de la App */
+.bg-ani-gradient {
+    background: linear-gradient(135deg, #2D63FF 0%, #9026E7 100%);
+    color: white;
+}
+
+/* Tarjetas con sombra suave como la móvil */
+.ani-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+    .ani-card:hover {
+        transform: translateY(-5px);
+    }
+
+/* Sidebar estilo moderno */
+.sidebar {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    border-right: 1px solid #eee;
+}

@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="fw-bold">Bienvenido, Ing. Supervisor</h2>
+        <p class="text-muted">Unidad de Fiscalización ANI</p>
+    </div>
+    <div class="ani-card p-3 bg-light border d-flex align-items-center">
+        <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+        <div>
+            <small class="d-block text-muted">PROYECTO ACTIVO</small>
+            <strong>Autopista Escuintla - Puerto Quetzal</strong>
+        </div>
+    </div>
+</div>
+
+<!-- Indicadores rápidos -->
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="ani-card p-4 text-center bg-white">
+            <i class="bi bi-speedometer2 text-primary fs-1"></i>
+            <h3 class="fw-bold mt-2">94%</h3>
+            <p class="text-muted">Operación</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="ani-card p-4 text-center bg-white">
+            <i class="bi bi-tools text-info fs-1"></i>
+            <h3 class="fw-bold mt-2">88%</h3>
+            <p class="text-muted">Mantenimiento</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="ani-card p-4 text-center bg-ani-gradient text-white">
+            <i class="bi bi-plus-circle fs-1"></i>
+            <h3 class="fw-bold mt-2">Nueva</h3>
+            <p>Crear Incidencia</p>
+        </div>
+    </div>
+</div>
+
+<!-- Tabla de Ultimos Reportes -->
+<div class="ani-card p-4 bg-white">
+    <h5 class="fw-bold mb-3">Últimos Reportes Enviados</h5>
+    <table class="table align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Proyecto</th>
+                <th>Incidencia</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CA-9 Sur</td>
+                <td>Obstrucción vial Km 34</td>
+                <td>Hace 20 min</td>
+                <td><span class="badge bg-warning text-dark">Pendiente</span></td>
+                <td><button class="btn btn-sm btn-outline-primary">Ver Detalle</button></td>
+            </tr>
+        </tbody>
+    </table>
+</div>

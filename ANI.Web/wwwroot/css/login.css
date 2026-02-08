@@ -1,0 +1,99 @@
+﻿/* Fondo con la imagen de la ANI */
+.login-page {
+    background: url('/img/fondo_ani.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    /* Capa oscura para que el texto resalte */
+    .login-page::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(15, 23, 42, 0.5); /* Azul muy oscuro traslúcido */
+        z-index: 1;
+    }
+
+/* Tarjeta de Login (Efecto Cristal) */
+.login-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Logo circular animado */
+.logo-container {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    margin: -90px auto 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border: 4px solid #fff;
+}
+
+/* Inputs modernos */
+.form-control-ani {
+    background: #f1f5f9;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 15px;
+    transition: all 0.3s;
+}
+
+    .form-control-ani:focus {
+        background: #fff;
+        border-color: #2D63FF;
+        box-shadow: 0 0 0 4px rgba(45, 99, 255, 0.1);
+        outline: none;
+    }
+
+/* Botón con el gradiente de la App Móvil */
+.btn-ani {
+    background: linear-gradient(135deg, #2D63FF 0%, #9026E7 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    width: 100%;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+    .btn-ani:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 15px rgba(144, 38, 231, 0.3);
+        filter: brightness(1.1);
+    }
+
+.footer-text {
+    font-size: 0.75rem;
+    color: #cbd5e1;
+    position: absolute;
+    bottom: 20px;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+}
